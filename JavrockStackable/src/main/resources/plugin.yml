@@ -1,0 +1,28 @@
+name: JavrockStackable
+version: 1.0.1
+main: id.my.javrocksmp.stackable.JavrockStackablePlugin
+api-version: "1.21"
+author: JavRock SMP
+description: Custom stack limit up to 1000 per permission without shulker boxes.
+
+commands:
+  jstack:
+    description: Kelola dan rapikan stack item Javrock Stackable.
+    usage: /<command> <reload|merge|limit>
+    permission: javrockstack.admin
+
+permissions:
+  javrockstack.admin:
+    description: Akses perintah admin Javrock Stackable
+    default: op
+  javrockstack.use:
+    description: Menggunakan stackable item
+    default: true
+  javrockstack.limit.100:
+    default: false
+  javrockstack.limit.300:
+    default: false
+  javrockstack.limit.500:
+    default: false
+  javrockstack.limit.1000:
+    default: false

@@ -1,0 +1,29 @@
+# Batas maksimum global (maksimal 1000 untuk logika/PDC)
+global-max-stack: 1000
+
+# Batas komponen max_stack_size Minecraft 1.21.11 (hard limit <= 99)
+component-max-stack: 99
+
+# Batas default jika player tidak punya permission limit khusus
+default-stack-limit: 64
+
+# Daftar permission limit (otomatis diambil nilai tertinggi yang dimiliki player)
+permission-limits:
+  javrockstack.limit.1000: 1000
+  javrockstack.limit.500: 500
+  javrockstack.limit.300: 300
+  javrockstack.limit.100: 100
+
+# Item yang dilarang di-stack (selain shulker box yang sudah otomatis diblokir)
+excluded-materials:
+  - BUNDLE
+  - WRITABLE_BOOK
+  - WRITTEN_BOOK
+  - TOTEM_OF_UNDYING
+  - ELYTRA
+  - SHIELD
+  - MACE
+  - TRIDENT
+
+# Blokir juga item yang punya damage / durability (tools, armor, senjata)
+skip-damageable: true
